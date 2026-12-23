@@ -432,6 +432,11 @@ static struct clk_regmap_mux gcc_usb3_prim_phy_pipe_clk_src = {
 };
 
 static const struct freq_tbl ftbl_gcc_gp1_clk_src[] = {
+	F(4800, P_BI_TCXO, 16, 1, 250),
+	F(10000, P_BI_TCXO, 16, 1, 120),
+	F(15000, P_BI_TCXO, 16, 1, 80),
+	F(20000, P_BI_TCXO, 16, 1, 60),
+	F(25000, P_BI_TCXO, 16, 1, 48),
 	F(50000000, P_GCC_GPLL0_OUT_EVEN, 6, 0, 0),
 	F(100000000, P_GCC_GPLL0_OUT_MAIN, 6, 0, 0),
 	F(200000000, P_GCC_GPLL0_OUT_MAIN, 3, 0, 0),
