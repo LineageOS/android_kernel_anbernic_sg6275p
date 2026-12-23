@@ -412,4 +412,15 @@ config JOYSTICK_SENSEHAT
 	  To compile this driver as a module, choose M here: the
 	  module will be called sensehat_joystick.
 
+
+config JOYSTICK_ANBERNIC
+	tristate "Anbernic joystick"
+	depends on SPI
+	help
+	  Say Y here if you have Anbernic joystick
+	  via SPI interface.
+
+	  To compile this driver as a module, choose M here: the
+	  module will be called anbernic-joystick.
+	
 endif
